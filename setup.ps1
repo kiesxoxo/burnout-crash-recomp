@@ -18,10 +18,10 @@ param(
 $ErrorActionPreference = 'Stop'
 $ProjectDir = $PSScriptRoot
 
-$SdkVersion = '0.10.0.24-dev.gbd833a2'
-$SdkUrl = 'https://github.com/rexglue/rexglue-sdk/releases/download/nightly-20261002-bd833a2a/' +
-          "rexglue-sdk-$SdkVersion-win-amd64.zip"
-$SdkSha256 = '1e19d7ec9be0d9d7e1a0088a34a33b068d4dea520181e81318528ef3b37627e7'
+$SdkVersion = '0.10.1'
+$SdkUrl = 'https://github.com/rexglue/rexglue-sdk/releases/download/' +
+          "/v$SdkVersion/rexglue-sdk-$SdkVersion-win-amd64.zip"
+$SdkSha256 = '26dbcd19e6976a7ad349917bffc58c1a0f21ad43d71a963d16b623c8e70d1f4d'
 $GameFiles = @{
     'DEFAULT.XEX'       = 'f2389f9b8655e6432a78db8a4adc4cf524e5c56a6a92d013b6f0fb0452d4b425'
     'DLL\CRASH.DLL.XEX' = 'bf66a2d38cf9a79dfe20558d289edb96b9f2346bf344613946a4ada897298338'
